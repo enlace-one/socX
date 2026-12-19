@@ -544,7 +544,7 @@ def combine(
 
     out = pd.concat(dfs)
 
-    timestamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d_%H%M%S")
+    timestamp = dt.datetime.now(dt.UTC).strftime("%Y%m%d_%H%M%S")
 
     output_filename = f"SOCX_COMBINED_FILE_{timestamp}.csv"
 

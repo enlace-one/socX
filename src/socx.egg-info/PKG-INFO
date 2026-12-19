@@ -1,21 +1,21 @@
 Metadata-Version: 2.4
 Name: socx
-Version: 2.5.1
+Version: 2.6.2
 Summary: A set of useful tools for a security operations center
 Author-email: Enlace <enlace.aman@gmail.com>
 Project-URL: Homepage, https://enlace.one
 Project-URL: Repository, https://github.com/enlace-one/socx
 Keywords: soc,security,operations,automation
 Classifier: Programming Language :: Python :: 3
-Classifier: Programming Language :: Python :: 3.10
 Classifier: Programming Language :: Python :: 3.11
 Classifier: Programming Language :: Python :: 3.12
 Classifier: Programming Language :: Python :: 3.13
 Classifier: Programming Language :: Python :: 3.14
+Classifier: Programming Language :: Python :: 3.15
 Classifier: Operating System :: Microsoft :: Windows
 Classifier: Intended Audience :: Information Technology
 Classifier: Topic :: Security
-Requires-Python: >=3.10
+Requires-Python: >=3.11
 Description-Content-Type: text/markdown
 Requires-Dist: numpy>=2.0
 Requires-Dist: pandas>=2.2

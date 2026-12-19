@@ -44,6 +44,14 @@ Examples:
 
 ## Dev Info
 
+### Dependency Upgrades
+
+1. Run ```uv lock --upgrade --exclude-newer "14 days"```
+2. Run ```uv lock --check --exclude-newer "14 days"```
+3. Run ```uv export --no-dev --no-emit-project --format requirements-txt --output-file requirements.txt```
+4. From the venv, run ```uv sync --locked --all-groups```
+
+
 ### Setup Cloned Repo
 
 1. Set up venv

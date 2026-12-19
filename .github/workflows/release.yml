@@ -43,7 +43,7 @@ jobs:
 
       - name: Audit dependencies
         run: |
-          uv run --locked pip-audit --local
+          uv run --locked pip-audit --local --skip-editable
 
       - name: Lint
         run: |

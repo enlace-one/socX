@@ -5,6 +5,9 @@ on:
     tags:
       - "v*"
 
+env:
+  UV_EXCLUDE_NEWER: "14 days"
+
 permissions:
   contents: read
 

@@ -3,7 +3,7 @@ repos:
     hooks:
       - id: uv-lock-check
         name: uv lock check
-        entry: uv run uv lock --check
+        entry: uv lock --check
         language: system
         files: ^pyproject\.toml$
         pass_filenames: false

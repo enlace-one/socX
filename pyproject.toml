@@ -1,6 +1,6 @@
 [project]
 name = "socx"
-version = "2.6.1"
+version = "2.6.2"
 description = "A set of useful tools for a security operations center"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -60,6 +60,10 @@ socx = "socx.socx:app"
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+
+[tool.uv]
+# Advance this UTC cutoff to 14 days before an intentional dependency refresh.
+exclude-newer = "2026-12-05T13:01:17.4744745Z"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/socx"]

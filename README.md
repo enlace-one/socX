@@ -46,8 +46,9 @@ Examples:
 
 ### Dependency Upgrades
 
-1. Run ```uv lock --upgrade --exclude-newer "14 days"```
-2. Run ```uv lock --check --exclude-newer "14 days"```
+1. Set "[tool.uv] -> exclude-newer" in pyproject.toml to 14 days ago
+2. Run ```uv lock --upgrade```
+2. Run ```uv lock --check```
 3. Run ```uv export --no-dev --no-emit-project --format requirements-txt --output-file requirements.txt```
 4. From the venv, run ```uv sync --locked --all-groups```
 
